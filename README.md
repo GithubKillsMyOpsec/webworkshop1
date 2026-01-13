@@ -1,6 +1,6 @@
-# GET vs POST
+# GET vs POST & Vhost
 
-A tiny Flask app that behaves differently based on HTTP method.
+A tiny Flask app that behaves differently based on HTTP method and Hostname. 
 
 ## Run locally
 
@@ -31,8 +31,8 @@ curl -X POST http://localhost:8000/mood -H 'Content-Type: application/json' -d '
 ## Docker
 
 ```bash
-docker build -t get-post-party .
-docker run --rm -p 8000:8000 get-post-party
+docker build -t webworkshop1 .
+docker run --rm -p 8000:8000 webworkshop1
 ```
 
 Visit `http://localhost:8000/`.
